@@ -6,7 +6,6 @@
 
 - **Best Practices** - Industry standards and conventions
 - **Boilerplate** - Reusable project templates and configurations
-- **Design Patterns** - Common solutions to recurring problems
 - **Frameworks & Libraries** - Setup guides and tips
 - **Tools & Utilities** - Helpful commands, configs, and resources
 - **Troubleshooting** - Solutions to common issues
@@ -47,7 +46,3 @@ When you learn something new:
 ## 📝 License
 
 Personal knowledge base - Feel free to reference and build upon these notes.
-
----
-
-**Last Updated:** February 2026
