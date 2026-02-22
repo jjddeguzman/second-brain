@@ -17,24 +17,11 @@
 
 - [Code Organization & Structure](./best-practices/code-organization.md)
 - [Naming Conventions](./best-practices/naming-conventions.md)
-- [Error Handling](./best-practices/error-handling.md)
-- [Performance Optimization](./best-practices/performance.md)
 
 ### Git & Version Control
 
 - [Git Workflow & Branching](./best-practices/git-workflow.md)
 - [Commit Message Standards](./best-practices/commit-messages.md)
-
-### Frontend Development
-
-- [HTML Best Practices](./best-practices/html-best-practices.md)
-- [CSS/SCSS Organization](./best-practices/scss-organization.md)
-- [Component Design](./best-practices/component-design.md)
-
-### Backend Development
-
-- [API Design](./best-practices/api-design.md)
-- [Database Best Practices](./best-practices/database-practices.md)
 
 ---
 
@@ -70,28 +57,6 @@
 
 ---
 
-## 🎨 Design Patterns
-
-### Structural Patterns
-
-- [Singleton Pattern](./design-patterns/singleton.md)
-- [Adapter Pattern](./design-patterns/adapter.md)
-- [Factory Pattern](./design-patterns/factory.md)
-
-### Behavioral Patterns
-
-- [Observer Pattern](./design-patterns/observer.md)
-- [Strategy Pattern](./design-patterns/strategy.md)
-- [Command Pattern](./design-patterns/command.md)
-
-### Frontend Patterns
-
-- [Container/Presentational Components](./design-patterns/container-presentational.md)
-- [Render Props](./design-patterns/render-props.md)
-- [State Management Patterns](./design-patterns/state-management.md)
-
----
-
 ## 🛠️ Frameworks & Libraries
 
 ### Angular
@@ -102,18 +67,6 @@
 - [Routing & Navigation](./frameworks/angular/routing.md)
 - [Forms & Validation](./frameworks/angular/forms.md)
 
-### React
-
-- [React Hooks](./frameworks/react/hooks.md)
-- [State Management (Redux, Context)](./frameworks/react/state-management.md)
-- [Performance Optimization](./frameworks/react/performance.md)
-
-### TypeScript
-
-- [Type Basics](./frameworks/typescript/types.md)
-- [Generics](./frameworks/typescript/generics.md)
-- [Interfaces vs Types](./frameworks/typescript/interfaces-vs-types.md)
-
 ---
 
 ## 🔧 Tools & Utilities
@@ -123,49 +76,6 @@
 - [VS Code Setup & Extensions](./tools/vscode-setup.md)
 - [Terminal Commands & Scripts](./tools/terminal-commands.md)
 - [Git Commands Cheat Sheet](./tools/git-cheatsheet.md)
-
-### Build Tools
-
-- [Webpack Configuration](./tools/webpack-config.md)
-- [Vite Setup Guide](./tools/vite-setup.md)
-- [npm vs yarn vs pnpm](./tools/package-managers.md)
-
-### Testing
-
-- [Unit Testing (Jest)](./tools/jest-testing.md)
-- [E2E Testing (Cypress, Playwright)](./tools/e2e-testing.md)
-
----
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-- [Build Errors](./troubleshooting/build-errors.md)
-- [Dependency Conflicts](./troubleshooting/dependency-conflicts.md)
-- [Performance Issues](./troubleshooting/performance-issues.md)
-- [Browser Compatibility](./troubleshooting/browser-compatibility.md)
-
-### Debugging
-
-- [Debugging Techniques](./troubleshooting/debugging-guide.md)
-- [Chrome DevTools Tips](./troubleshooting/devtools.md)
-
----
-
-## 📚 Learning Notes
-
-### Study Topics
-
-- [JavaScript Deep Dive](./learning-notes/javascript-deep-dive.md)
-- [CSS Advanced Concepts](./learning-notes/css-advanced.md)
-- [Web Performance](./learning-notes/web-performance.md)
-- [Security & Authentication](./learning-notes/security.md)
-
-### Project Learnings
-
-- [Project Retrospectives](./learning-notes/retrospectives.md)
-- [Lessons Learned](./learning-notes/lessons-learned.md)
 
 ---
 
@@ -180,6 +90,7 @@
 ### Adding New Content
 
 When you learn something new:
+
 1. Create a markdown file in the appropriate folder
 2. Add a link in this index.md
 3. Reference related concepts

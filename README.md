@@ -2,6 +2,10 @@
 
 > A comprehensive knowledge repository for development best practices, boilerplate templates, design patterns, and accumulated learnings.
 
+## 🎯 Central Hub
+
+- [📍 Go to Central Hub](index.md) - Your central hub for navigation
+
 ## 📚 Topics
 
 - **Best Practices** - Industry standards and conventions
